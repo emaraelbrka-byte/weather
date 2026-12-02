@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--sunny-bg);
+  color: var(--ink);
+}
+:root {
+  --primary: #1d6ad1;
+  --on-primary: #ffffff;
+  --primary-soft: #e3eefc;
+  --sun: #f5a524;
+  --sun-strong: #c77700;
+  --surface: #f5f9ff;
+  --card: #ffffff;
+  --ink: #0f2a44;
+  --muted: #56677c;
+  --border: #7a90ab;
+  --divider: #dce6f2;
+  --sunny-bg: #fff2d7;
+  --rainy-bg: #e4eaf2;
+  --error: #c0392b;
+  --radius-md: 12px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}

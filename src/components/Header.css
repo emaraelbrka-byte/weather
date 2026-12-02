@@ -1,0 +1,44 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 25px;
+}
+header .sun {
+  color: var(--sun);
+  font-size: 26px;
+}
+header .icon-h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header h1 {
+  font-size: 20px;
+}
+.two-btn button {
+  text-align: center;
+  color: black;
+  background-color: var(--on-primary);
+  padding: 5px 10px;
+  border-style: none;
+  border-radius: var(--radius-md);
+}
+.two-btn {
+  display: flex;
+  gap: 2px;
+  background-color: var(--on-primary);
+  padding: 3px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.two-btn .active {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+
+.two-btn button:not(.active):hover {
+  background-color: var(--primary-soft);
+}

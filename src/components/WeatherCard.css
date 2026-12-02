@@ -1,0 +1,83 @@
+main {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  background-color: var(--card);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  margin-bottom: 25px;
+}
+
+main p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.two-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: var(--sunny-bg);
+  padding: 10px;
+  border-radius: var(--radius-md);
+}
+
+.card-head {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.card-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.flex {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.theSun {
+  font-size: 80px;
+  color: var(--sun);
+}
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.column > :first-child {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.column > :last-child {
+  color: var(--muted);
+}
+
+main h2 {
+  font-size: 28px;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+  main > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+}
