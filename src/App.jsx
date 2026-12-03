@@ -4,6 +4,7 @@ import SearchBar from "./components/SearchBar";
 import WeatherCard from "./components/WeatherCard";
 import FiveDayCards from "./components/FiveDayCards";
 import ErrorMessage from "./components/ErrorMessage";
+import Footer from "./components/Footer";
 import { useState } from "react";
 
 function App() {
@@ -70,6 +71,7 @@ function App() {
           </>
         )
       )}
+      <Footer />
     </div>
   );
 }
